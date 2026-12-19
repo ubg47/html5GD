@@ -13,7 +13,7 @@ const runtimeData = (function () {
         buildURL: "bin",
         loaderURL: "bin/texas-holdem-poker_Web_GameDistribution.loader.js",
         dataURL: "bin/texas-holdem-poker_Web_GameDistribution.data.unityweb",
-        frameworkURL: "bin/texas-holdem-poker_Web_GameDistribution.framework.js",
+        frameworkURL: "bin/texas-holdem-poker_Web_GameDistribution.framework.js.unityweb",
         workerURL: "",
         codeURL: "bin/texas-holdem-poker_Web_GameDistribution.wasm.unityweb",
         symbolsURL: "",
